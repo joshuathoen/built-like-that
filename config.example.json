@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy to config.local.json (not in git) and adjust. Empty values = auto-detect (PATH, then the usual install location). Forward slashes work on Windows too. Relative paths are relative to the project root.",
+  "blender": "",
+  "ffmpeg": "",
+  "ffprobe": "",
+  "qaac": "",
+  "voicestudio_python": "",
+  "aac_encoder": "auto",
+  "whisper_model": "large-v3-turbo",
+  "render_jobs": 3,
+
+  "_examples_windows": {
+    "blender": "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe",
+    "ffmpeg": "C:/ffmpeg/bin/ffmpeg.exe",
+    "ffprobe": "C:/ffmpeg/bin/ffprobe.exe",
+    "qaac": "C:/tools/qaac/x64/qaac64.exe"
+  },
+  "_examples_macos": {
+    "blender": "/Applications/Blender.app/Contents/MacOS/Blender",
+    "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+    "voicestudio_python": "~/Library/Application Support/VoiceStudio/runtime/project/.venv/bin/python"
+  }
+}

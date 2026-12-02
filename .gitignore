@@ -1,0 +1,51 @@
+# ---- secrets and machine-specific config (never in git) ----
+.env
+.env.*
+!.env.example
+config.local.json
+
+# ---- OS / editor / Python ----
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- Blender autosaves ----
+*.blend1
+*.blend2
+*.blend@
+*.blend.tmp
+
+# ---- generated: renders, frames, videos, logs ----
+# Everything in output/ is generated, except the final narration takes that the compositors read
+# (output/voice/<episode>/final*.wav/.json, ~10 MB each): the PC needs them to render.
+/output/*
+!/output/voice/
+/output/voice/*/*
+!/output/voice/*/final*.wav
+!/output/voice/*/final*.json
+*.mov
+*.log
+# extracted single frames of the reference videos (re-creatable from references/*.mp4)
+/analysis/*/frames/
+
+# ---- model downloads and caches ----
+.cache/
+.hf_cache/
+huggingface/
+models_cache/
+*.safetensors
+*.ckpt
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.bin
+/analysis/*/source.mp4
+
+# ---- third-party reference material (copyrighted, never public) ----
+/references/
+/analysis/
